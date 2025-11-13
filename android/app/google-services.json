@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "930371111429",
+    "project_id": "cloud-messaging-117e6",
+    "storage_bucket": "cloud-messaging-117e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930371111429:android:5a5b498034a3fab8572a6c",
+        "android_client_info": {
+          "package_name": "com.example.inclass17"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt0VE-0zISi61do3R2xuLRuURr5OcrRaw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
